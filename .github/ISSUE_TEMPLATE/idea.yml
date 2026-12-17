@@ -1,0 +1,15 @@
+name: An idea · 建议
+description: Something you'd like handy.md to do · 希望 handy.md 能做的事
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do? · 你想做什么？
+      description: The situation helps more than the solution. · 说说用在什么场合，比直接说方案更有帮助。
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it now? · 现在是怎么做的？

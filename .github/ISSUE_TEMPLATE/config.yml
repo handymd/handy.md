@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guide · 使用指南
+    url: https://handy.md/guide
+    about: How each feature works. · 每个功能怎么用。
+  - name: Purchases and anything private · 购买和隐私问题
+    url: https://handy.md/support
+    about: Write to us by email instead. · 请发邮件给我们。
+  - name: The board format · 画板格式
+    url: https://github.com/handymd/board/issues
+    about: Questions about the text format itself. · 关于文字格式本身的问题。
