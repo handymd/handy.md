@@ -113,6 +113,17 @@ mindmap m 0,440 "- Next\n  - Mockups\n    - Light\n    - Dark\n  - Review\n  - S
 
 The [user guide](https://handy.md/guide/getting-started) covers each of these.
 
+### Skills for AI apps
+
+Two skills help an AI app work with handy.md. [`handy`](skills/handy/SKILL.md) finds the app, connects to its MCP server and works with your notes. [`board`](https://github.com/handymd/board/blob/main/skills/board/SKILL.md) writes and changes boards. In Claude Code, type:
+
+```text
+/plugin install handy --marketplace handymd/handy.md
+/plugin install board --marketplace handymd/handy.md
+```
+
+For another app that reads skills, copy the skill's folder to where the app keeps its own.
+
 ## Availability
 
 handy.md is at version 0.6.0 and has not been released yet.
@@ -133,6 +144,6 @@ Issues are public. Please don't post private notes, recovery codes or passwords.
 
 ## About this repository
 
-This repository holds handy.md's introduction and takes reports and ideas. The app's source code isn't here.
+This repository holds handy.md's introduction and the `handy` skill, and takes reports and ideas. The app's source code isn't here.
 
 The text, the pictures, the name "handy.md" and the icon are © 2026 handy.md, all rights reserved. The board format has a repository and a license of its own.

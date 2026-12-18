@@ -113,6 +113,17 @@ mindmap m 0,440 "- 다음 단계\n  - 시안\n    - 라이트\n    - 다크\n  -
 
 각 기능은 [사용 안내](https://handy.md/ko/guide/getting-started)에서 설명합니다.
 
+### AI 앱을 위한 스킬
+
+AI 앱에서 handy.md를 쓰도록 돕는 스킬이 두 가지 있습니다. [`handy`](skills/handy/SKILL.md)는 앱을 찾아 MCP 서버에 연결하고 노트를 다룹니다. [`board`](https://github.com/handymd/board/blob/main/skills/board/SKILL.md)는 보드를 쓰고 고칩니다. Claude Code에서는 다음과 같이 입력합니다.
+
+```text
+/plugin install handy --marketplace handymd/handy.md
+/plugin install board --marketplace handymd/handy.md
+```
+
+스킬을 지원하는 다른 앱에서는 스킬 폴더를 그 앱이 스킬을 두는 위치에 복사하세요.
+
 ## 지원 현황
 
 handy.md는 현재 버전 0.6.0이며 아직 출시되지 않았습니다.
@@ -133,6 +144,6 @@ handy.md는 현재 버전 0.6.0이며 아직 출시되지 않았습니다.
 
 ## 이 저장소에 대하여
 
-handy.md를 소개하고 문제 신고와 제안을 받는 저장소입니다. 앱의 소스 코드는 여기에 없습니다.
+handy.md의 소개와 `handy` 스킬을 담고, 문제 신고와 제안을 받는 저장소입니다. 앱의 소스 코드는 여기에 없습니다.
 
 글, 그림, “handy.md”라는 이름과 아이콘은 © 2026 handy.md가 모든 권리를 보유합니다. 보드 형식에는 별도의 저장소와 라이선스가 있습니다.
