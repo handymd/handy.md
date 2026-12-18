@@ -1,0 +1,9 @@
+{
+  "name": "handy",
+  "displayName": "handy.md",
+  "description": "Connects to handy.md, the Markdown notes app, through its MCP server, and works with the notes there",
+  "author": { "name": "handy.md", "url": "https://handy.md" },
+  "homepage": "https://handy.md/guide/ai-mcp",
+  "repository": "https://github.com/handymd/handy.md",
+  "keywords": ["notes", "markdown", "mcp"]
+}

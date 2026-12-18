@@ -113,6 +113,17 @@ mindmap m 0,440 "- 下一步\n  - 视觉稿\n    - 浅色\n    - 深色\n  - 评
 
 這些功能在[使用指南](https://handy.md/zh/guide/getting-started)裡都有介紹。
 
+### 給 AI App 的 skill
+
+有兩個 skill 幫 AI App 使用 handy.md。[`handy`](skills/handy/SKILL.md) 找到 App，連接它的 MCP 伺服器，並處理你的筆記。[`board`](https://github.com/handymd/board/blob/main/skills/board/SKILL.md) 寫畫板、改畫板。在 Claude Code 裡輸入：
+
+```text
+/plugin install handy --marketplace handymd/handy.md
+/plugin install board --marketplace handymd/handy.md
+```
+
+其他支援 skill 的 App，把 skill 的資料夾複製到該 App 存放 skill 的位置即可。
+
 ## 現在能用嗎
 
 handy.md 目前是 0.6.0 版，還沒有正式推出。
@@ -133,6 +144,6 @@ issue 是公開的，請不要貼私人筆記、復原碼或密碼。涉及隱�
 
 ## 關於這個儲存庫
 
-這裡放 handy.md 的介紹，也接收問題和建議。App 的原始碼不在這裡。
+這裡放 handy.md 的介紹和 `handy` skill，也接收問題和建議。App 的原始碼不在這裡。
 
 文字、圖片、「handy.md」這個名稱和圖示 © 2026 handy.md，保留所有權利。畫板格式有自己的儲存庫和授權條款。

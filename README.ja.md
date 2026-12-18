@@ -113,6 +113,17 @@ mindmap m 0,440 "- 次にやること\n  - デザイン案\n    - ライト\n   
 
 それぞれの使い方は[ガイド](https://handy.md/ja/guide/getting-started)で説明しています。
 
+### AIアプリ向けのスキル
+
+AIアプリでhandy.mdを使うためのスキルが2つあります。[`handy`](skills/handy/SKILL.md)はアプリを見つけてMCPサーバにつなぎ、ノートを扱います。[`board`](https://github.com/handymd/board/blob/main/skills/board/SKILL.md)はボードを書いたり直したりします。Claude Codeでは次のように入力します。
+
+```text
+/plugin install handy --marketplace handymd/handy.md
+/plugin install board --marketplace handymd/handy.md
+```
+
+スキルに対応したほかのアプリでは、スキルのフォルダを、そのアプリがスキルを置く場所にコピーしてください。
+
 ## 提供状況
 
 handy.mdは現在バージョン0.6.0で、まだ公開していません。
@@ -133,6 +144,6 @@ issueは公開されます。個人的なノート、復旧コード、パスワ
 
 ## このリポジトリについて
 
-handy.mdの紹介を置き、不具合の報告や提案を受け付けるリポジトリです。アプリのソースコードはここにはありません。
+handy.mdの紹介と`handy`スキルを置き、不具合の報告や提案を受け付けるリポジトリです。アプリのソースコードはここにはありません。
 
 文章、画像、「handy.md」の名前とアイコンは © 2026 handy.md、無断転載を禁じます。ボードの形式には、専用のリポジトリとライセンスがあります。

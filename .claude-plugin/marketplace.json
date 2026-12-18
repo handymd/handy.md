@@ -1,0 +1,17 @@
+{
+  "name": "handymd",
+  "owner": { "name": "handy.md", "url": "https://handy.md" },
+  "description": "Skills for handy.md, the Markdown notes app, and for its boards",
+  "plugins": [
+    {
+      "name": "handy",
+      "source": "./",
+      "description": "Connects to handy.md, the Markdown notes app, through its MCP server, and works with the notes there"
+    },
+    {
+      "name": "board",
+      "source": { "source": "github", "repo": "handymd/board" },
+      "description": "Writes and edits boards: diagrams as plain text in a Markdown code block"
+    }
+  ]
+}
