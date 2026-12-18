@@ -1,6 +1,7 @@
 ---
 name: handy
 description: Connects to handy.md, the Markdown notes app, through its built-in MCP server, and works with the user's notes there. Use when the user names handy.md or Handy and wants to find, read, save, change or organize notes, when they ask to connect Claude, Codex or another AI app to handy.md, when its tools are missing or answer with an error, or when they want a handy:// link. Not for Markdown files kept elsewhere.
+license: Apache-2.0
 ---
 
 # handy.md

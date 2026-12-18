@@ -5,5 +5,6 @@
   "author": { "name": "handy.md", "url": "https://handy.md" },
   "homepage": "https://handy.md/guide/ai-mcp",
   "repository": "https://github.com/handymd/handy.md",
+  "license": "Apache-2.0",
   "keywords": ["notes", "markdown", "mcp"]
 }

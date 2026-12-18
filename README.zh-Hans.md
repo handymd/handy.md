@@ -146,4 +146,6 @@ issue 是公开的，请不要贴私人笔记、恢复码或密码。涉及隐�
 
 这里放 handy.md 的介绍和 `handy` skill，也接收问题和建议。应用的源代码不在这里。
 
-文字、图片、「handy.md」这个名称和图标 © 2026 handy.md，保留所有权利。画板格式有自己的仓库和许可证。
+`handy` skill，也就是 [`skills/handy`](skills/handy) 文件夹，采用 [Apache License 2.0](skills/handy/LICENSE)，但不授予使用 handy.md 名称和图标的权利。
+
+其余文字、图片、「handy.md」这个名称和图标 © 2026 handy.md，保留所有权利。画板格式有自己的仓库和许可证。

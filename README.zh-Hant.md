@@ -146,4 +146,6 @@ issue 是公開的，請不要貼私人筆記、復原碼或密碼。涉及隱�
 
 這裡放 handy.md 的介紹和 `handy` skill，也接收問題和建議。App 的原始碼不在這裡。
 
-文字、圖片、「handy.md」這個名稱和圖示 © 2026 handy.md，保留所有權利。畫板格式有自己的儲存庫和授權條款。
+`handy` skill，也就是 [`skills/handy`](skills/handy) 資料夾，採用 [Apache License 2.0](skills/handy/LICENSE)，但不授予使用 handy.md 名稱和圖示的權利。
+
+其餘文字、圖片、「handy.md」這個名稱和圖示 © 2026 handy.md，保留所有權利。畫板格式有自己的儲存庫和授權條款。
