@@ -146,4 +146,6 @@ Issues are public. Please don't post private notes, recovery codes or passwords.
 
 This repository holds handy.md's introduction and the `handy` skill, and takes reports and ideas. The app's source code isn't here.
 
-The text, the pictures, the name "handy.md" and the icon are © 2026 handy.md, all rights reserved. The board format has a repository and a license of its own.
+The `handy` skill, the folder [`skills/handy`](skills/handy), is under the [Apache License 2.0](skills/handy/LICENSE), which doesn't grant rights to the handy.md name or icon.
+
+The rest of the text, the pictures, the name "handy.md" and the icon are © 2026 handy.md, all rights reserved. The board format has a repository and a license of its own.
