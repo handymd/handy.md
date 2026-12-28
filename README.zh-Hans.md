@@ -10,7 +10,7 @@
 
 [English](README.md) · 简体中文 · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[网站](https://handy.md/zh) · [体验编辑手感](https://handy.md/new?lang=zh) · [更新记录](https://handy.md/zh/changelog)
+[网站](https://handy.md/zh) · [App Store](https://apps.apple.com/app/id6841505039) · [下载 Mac 版](https://download.handy.md/Handy.dmg) · [体验编辑手感](https://handy.md/new?lang=zh) · [更新记录](https://handy.md/zh/changelog)
 
 <br>
 
@@ -31,7 +31,7 @@
 
 ## 图也是文字
 
-画板、导图和图表都是笔记里的代码块。在屏幕上编辑画板或导图，handy.md 会同步更新对应的文字，所以文件在任何编辑器里都能读。画板的文字格式正在整理成一份开放的规范，放在 [handymd/board](https://github.com/handymd/board)。
+画板、导图和图表都是笔记里的代码块。在屏幕上编辑画板或导图，handy.md 会同步更新对应的文字，所以文件在任何编辑器里都能读。画板的文字格式是开放的，规范在 [handymd/board](https://github.com/handymd/board)。
 
 ### 画板
 
@@ -103,13 +103,13 @@ mindmap m 0,440 "- 下一步\n  - 视觉稿\n    - 浅色\n    - 深色\n  - 评
 | 功能 | 说明 |
 |---|---|
 | **整理** | 多层文件夹、可以带子标签的 `#标签`、`[[双链]]` 和反链；提到了这篇笔记、但还没加链接的地方，反链里也会列出。属性用的是 YAML front matter。 |
-| **搜索** | 快速打开（<kbd>⌘P</kbd>）先模糊匹配标题，支持拼音，再搜索所有笔记的正文。搜索还能找出意思相近、但用词不同的笔记，用的模型就在设备上运行。 |
+| **搜索** | 快速打开（<kbd>⇧⌘P</kbd>）先模糊匹配标题，支持拼音，再搜索所有笔记的正文。搜索还能找出意思相近、但用词不同的笔记，支持中文和英文，用的模型就在设备上运行。 |
 | **表格** | 每个单元格都是一个独立的编辑器，可以有格式、列表和链接。 |
-| **收集** | 从网页、Word 或 Google 文档粘贴时保留格式。可以保存网页，在任何应用里按全局快捷键随手记，也可以导入备忘录或 Obsidian 库。 |
-| **密码** | 用两对竖线 `\|\|` 把密码括起来，屏幕上只显示六个圆点。开启加密后，文件里存的是密文，用触控 ID、面容 ID 或登录密码验证后才能看到。 |
+| **公式** | 用 LaTeX 写，可以放在一行文字里，也可以独立成行，支持化学式。 |
+| **收集** | 从网页、Word 或 Google 文档粘贴时保留格式。在 Mac 上，可以在任何应用里按全局快捷键随手记，也可以导入备忘录或 Obsidian 库。 |
 | **历史版本** | 逐字对比一篇笔记和它以前的版本，也可以恢复。历史版本只存在各自的设备上。 |
-| **导出** | 一篇笔记可以导出成 Markdown、纯文本、PDF、网页或 EPUB；一个文件夹、一个标签或整个笔记库，可以导出成除 PDF 以外的这些格式。 |
-| **AI 应用** | 自带 [MCP](https://modelcontextprotocol.io) 服务器，Claude、Cursor 等应用可以搜索和阅读你的笔记，你允许的话还能修改。它在你自己的电脑上运行。 |
+| **导出** | 一篇笔记可以导出成 Markdown、纯文本、PDF 或网页；一个文件夹、一个标签或整个笔记库，可以导出成除 PDF 以外的这些格式。 |
+| **AI 应用** | 自带 [MCP](https://modelcontextprotocol.io) 服务器，Claude、Cursor 等应用可以搜索和阅读你的笔记，你允许的话还能修改。它在你自己的 Mac 上运行，需要 Lifetime。 |
 
 这些功能在[使用指南](https://handy.md/zh/guide/getting-started)里都有介绍。
 
@@ -124,17 +124,21 @@ mindmap m 0,440 "- 下一步\n  - 视觉稿\n    - 浅色\n    - 深色\n  - 评
 
 其他支持 skill 的应用，把 skill 的文件夹复制到该应用存放 skill 的位置即可。
 
+`handy` skill 要用 MCP 服务器，所以需要 Lifetime，而 Mac 版的 Lifetime 还没有开放购买。`board` skill 是免费的，没有 handy.md 也能用。
+
 ## 现在能用吗
 
-handy.md 目前是 0.6.0 版，还没有正式发布。
+能。iPhone、iPad 和 Mac 版都已经发布。
 
 | 平台 | 状态 |
 |---|---|
-| iPhone、iPad、Mac | 最先上架 App Store，是同一个应用，只需买一次 |
-| Windows、Android | 正在做，还没有发布日期 |
-| 网页 | [handy.md/new](https://handy.md/new?lang=zh) 可以在浏览器里写一篇笔记，不需要账号。能打开你自己笔记库（在 iCloud 或 WebDAV 服务器上）的网页版正在测试。 |
+| iPhone、iPad | 在 [App Store](https://apps.apple.com/app/id6841505039) 下载，中国大陆和欧盟的 App Store 暂时还没有 |
+| Mac | [在这里下载](https://download.handy.md/Handy.dmg)，需要 macOS 13 或更高版本，以后会自己更新。目前是免费版，它的 Lifetime 即将开放购买。 |
+| 网页 | [handy.md/new](https://handy.md/new?lang=zh) 可以在浏览器里写一篇笔记，不需要账号。[app.handy.md](https://app.handy.md/) 还在测试，笔记存在浏览器里；用电脑上的 Chrome 或 Edge，还可以打开一个文件夹里的 `.md` 文件。 |
 
-可以一直免费写，没有时间限制。永久版是一次买断，增加这些功能：通过你自己的 iCloud 或 WebDAV 服务器同步，自动合并冲突，供 AI 应用使用的 MCP 服务器，导出 PDF、网页和 EPUB，模板，另外五套主题，以及 7 天以前的历史版本。
+暂时没有 Windows 和 Android 版的计划。
+
+可以一直免费写，没有时间限制。Lifetime（永久版）是一次买断，增加这些功能：通过你自己的 iCloud 或 WebDAV 服务器同步，自动合并冲突，供 AI 应用使用的 MCP 服务器，导出 PDF，另外五套主题，7 天以前的历史版本，以及购买后 12 个月内推出的每一项新功能。详见[价格](https://handy.md/zh/pricing)。
 
 ## 问题和建议
 
