@@ -7,7 +7,7 @@ Links to a note, or that open, search, make and add to notes. They work on a dev
 | `handy://note/Journal/2026-12-08.md` | Opens the note at that path in the library. `#Heading` after it goes to a heading |
 | `handy://open?note=Weekly%20plan` | Opens a note by its title, alias or file name. `&heading=…` goes to a heading |
 | `handy://new?title=…&text=…&tags=a,b&folder=…` | Makes a note. A name that is taken gets a new one, and nothing is written over |
-| `handy://new?template=Meeting%20Notes&title=…` | Makes a note from a template, which is part of the Lifetime version. Without it, makes the note with no template |
+| `handy://new?template=Meeting%20Notes&title=…` | Makes a note from a template |
 | `handy://append?note=…&text=…&heading=…` | Adds text to the end of a note, or of one heading's section |
 | `handy://search?q=…` | Shows a search |
 | `handy://tag/work/projects` | Shows the notes with a tag |
