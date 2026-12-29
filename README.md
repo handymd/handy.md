@@ -10,7 +10,7 @@ A native Markdown notes app where each note is a plain `.md` file. Draw flowchar
 
 English · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Website](https://handy.md) · [Try the editor](https://handy.md/new) · [What's new](https://handy.md/changelog)
+[Website](https://handy.md) · [App Store](https://apps.apple.com/app/id6841505039) · [Download for Mac](https://download.handy.md/Handy.dmg) · [Try the editor](https://handy.md/new) · [What's new](https://handy.md/changelog)
 
 <br>
 
@@ -31,7 +31,7 @@ English · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md
 
 ## Drawings are text too
 
-Boards, mind maps and diagrams are fenced code blocks in the note. Edit a board or a mind map on screen and handy.md updates its text, so the file stays readable in any editor. The text of a board is being written up as an open format, at [handymd/board](https://github.com/handymd/board).
+Boards, mind maps and diagrams are fenced code blocks in the note. Edit a board or a mind map on screen and handy.md updates its text, so the file stays readable in any editor. The text of a board is an open format, with its specification at [handymd/board](https://github.com/handymd/board).
 
 ### Boards
 
@@ -103,13 +103,13 @@ mindmap m 0,440 "- Next\n  - Mockups\n    - Light\n    - Dark\n  - Review\n  - S
 | Feature | What it does |
 |---|---|
 | **Organize** | Nested folders, `#tags` with subtags, `[[wiki links]]` and backlinks, which also list mentions that aren't linked yet. Properties are YAML front matter. |
-| **Search** | Quick Open (<kbd>⌘P</kbd>) matches titles fuzzily, Pinyin included, then the text of every note. Search also finds notes about the same thing in other words, with a model that runs on the device. |
+| **Search** | Quick Open (<kbd>⇧⌘P</kbd>) matches titles fuzzily, Pinyin included, then the text of every note. Search also finds notes about the same thing in other words, in English and Chinese, with a model that runs on the device. |
 | **Tables** | Every cell is an editor of its own, with formatting, lists and links. |
-| **Capture** | Paste from the web, Word or Google Docs with formatting kept. Save web pages, take a quick note from any app with a global shortcut, and import Apple Notes or an Obsidian vault. |
-| **Passwords** | Put a password between `\|\|` bars and it shows as six dots. With encryption on, the file holds ciphertext, and Touch ID, Face ID or the login password shows the value. |
+| **Formulas** | LaTeX, within a line of text or on lines of its own, chemistry included. |
+| **Capture** | Paste from the web, Word or Google Docs with formatting kept. On a Mac, take a quick note from any app with a global shortcut, and import Apple Notes or an Obsidian vault. |
 | **Version history** | Compare a note with an earlier version, word by word, and restore it. History is kept on each device. |
-| **Export** | One note as Markdown, plain text, PDF, a web page or an EPUB. A folder, a tag or the whole library in any of these but PDF. |
-| **AI apps** | A built-in [MCP](https://modelcontextprotocol.io) server lets Claude, Cursor and others search and read your notes, and change them if you allow it. It runs on your computer. |
+| **Export** | One note as Markdown, plain text, PDF or a web page. A folder, a tag or the whole library in any of these but PDF. |
+| **AI apps** | A built-in [MCP](https://modelcontextprotocol.io) server lets Claude, Cursor and others search and read your notes, and change them if you allow it. It runs on your Mac, and is part of Lifetime. |
 
 The [user guide](https://handy.md/guide/getting-started) covers each of these.
 
@@ -124,17 +124,21 @@ Two skills help an AI app work with handy.md. [`handy`](skills/handy/SKILL.md) f
 
 For another app that reads skills, copy the skill's folder to where the app keeps its own.
 
+The `handy` skill needs the MCP server, so it needs Lifetime, which isn't on sale for the Mac download yet. The `board` skill is free, and works without handy.md.
+
 ## Availability
 
-handy.md is at version 0.6.0 and has not been released yet.
+handy.md is out for iPhone, iPad and Mac.
 
 | Platform | Status |
 |---|---|
-| iPhone, iPad, Mac | Coming to the App Store first, as one app with one purchase |
-| Windows, Android | In progress, with no release date yet |
-| Web | [handy.md/new](https://handy.md/new) edits one note in the browser, with no account. A web version that opens your own library, in iCloud or on a WebDAV server, is in testing. |
+| iPhone, iPad | On the [App Store](https://apps.apple.com/app/id6841505039), but not yet in mainland China or the European Union |
+| Mac | [Download it here](https://download.handy.md/Handy.dmg). It needs macOS 13 or later, and updates itself. This is the free version for now; Lifetime for it is coming soon. |
+| Web | [handy.md/new](https://handy.md/new) edits one note in the browser, with no account. [app.handy.md](https://app.handy.md/), in testing, keeps your notes in the browser. In Chrome or Edge on a computer, it can also open a folder of `.md` files. |
 
-Writing is free, with no time limit. A one-time purchase, the lifetime version, adds sync through your own iCloud or WebDAV server, automatic merging of conflicts, the MCP server for AI apps, export to PDF, web page and EPUB, templates, five more themes, and version history older than 7 days.
+There are no plans for Windows or Android right now.
+
+Writing is free, with no time limit. Lifetime, a one-time purchase, adds sync through your own iCloud or WebDAV server, automatic merging of conflicts, the MCP server for AI apps, PDF export, five more themes, version history older than 7 days, and every feature released in the 12 months after you buy. See [Pricing](https://handy.md/pricing).
 
 ## Questions and problems
 

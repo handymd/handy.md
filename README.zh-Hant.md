@@ -10,7 +10,7 @@
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · 繁體中文 · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[網站](https://handy.md/zh) · [試用編輯器](https://handy.md/new?lang=zh) · [更新紀錄](https://handy.md/zh/changelog)（網站為簡體中文）
+[網站](https://handy.md/zh) · [App Store](https://apps.apple.com/app/id6841505039) · [下載 Mac 版](https://download.handy.md/Handy.dmg) · [試用編輯器](https://handy.md/new?lang=zh) · [更新紀錄](https://handy.md/zh/changelog)（網站為簡體中文）
 
 <br>
 
@@ -31,7 +31,7 @@
 
 ## 圖也是文字
 
-畫板、心智圖和圖表都是筆記裡的程式碼區塊。在螢幕上編輯畫板或心智圖，handy.md 會同步更新對應的文字，所以檔案在任何編輯器裡都能讀。畫板的文字格式正在整理成一份開放的規範，放在 [handymd/board](https://github.com/handymd/board)。
+畫板、心智圖和圖表都是筆記裡的程式碼區塊。在螢幕上編輯畫板或心智圖，handy.md 會同步更新對應的文字，所以檔案在任何編輯器裡都能讀。畫板的文字格式是開放的，規範在 [handymd/board](https://github.com/handymd/board)。
 
 ### 畫板
 
@@ -103,13 +103,13 @@ mindmap m 0,440 "- 下一步\n  - 视觉稿\n    - 浅色\n    - 深色\n  - 评
 | 功能 | 說明 |
 |---|---|
 | **整理** | 多層檔案夾、可以有子標籤的 `#標籤`、`[[雙向連結]]` 和反向連結；提到了這篇筆記、但還沒加上連結的地方，反向連結裡也會列出。屬性用的是 YAML front matter。 |
-| **搜尋** | 快速開啟（<kbd>⌘P</kbd>）先模糊匹配標題，支援拼音，再搜尋所有筆記的內文。搜尋還能找出意思相近、但用詞不同的筆記，用的模型就在裝置上執行。 |
+| **搜尋** | 快速開啟（<kbd>⇧⌘P</kbd>）先模糊匹配標題，支援拼音，再搜尋所有筆記的內文。搜尋還能找出意思相近、但用詞不同的筆記，支援中文和英文，用的模型就在裝置上執行。 |
 | **表格** | 每個儲存格都是一個獨立的編輯器，可以有格式、列表和連結。 |
-| **收集** | 從網頁、Word 或 Google 文件貼上時保留格式。可以儲存網頁，在任何 App 裡按全域快速鍵隨手記，也可以匯入備忘錄或 Obsidian 庫。 |
-| **密碼** | 用兩對直線 `\|\|` 把密碼括起來，螢幕上只顯示六個圓點。開啟加密後，檔案裡存的是密文，用 Touch ID、Face ID 或登入密碼驗證後才能看到。 |
+| **公式** | 用 LaTeX 寫，可以放在一行文字裡，也可以獨立成行，支援化學式。 |
+| **收集** | 從網頁、Word 或 Google 文件貼上時保留格式。在 Mac 上，可以在任何 App 裡按全域快速鍵隨手記，也可以匯入備忘錄或 Obsidian 庫。 |
 | **歷史版本** | 逐字對比一篇筆記和它以前的版本，也可以回復。歷史版本只存在各自的裝置上。 |
-| **輸出** | 一篇筆記可以輸出成 Markdown、純文字、PDF、網頁或 EPUB；一個檔案夾、一個標籤或整個筆記庫，除了 PDF 以外的這些格式都能輸出。 |
-| **AI App** | 內建 [MCP](https://modelcontextprotocol.io) 伺服器，Claude、Cursor 等 App 可以搜尋和閱讀你的筆記，你允許的話還能修改。它在你自己的電腦上執行。 |
+| **輸出** | 一篇筆記可以輸出成 Markdown、純文字、PDF 或網頁；一個檔案夾、一個標籤或整個筆記庫，除了 PDF 以外的這些格式都能輸出。 |
+| **AI App** | 內建 [MCP](https://modelcontextprotocol.io) 伺服器，Claude、Cursor 等 App 可以搜尋和閱讀你的筆記，你允許的話還能修改。它在你自己的 Mac 上執行，需要 Lifetime。 |
 
 這些功能在[使用指南](https://handy.md/zh/guide/getting-started)裡都有介紹。
 
@@ -124,17 +124,21 @@ mindmap m 0,440 "- 下一步\n  - 视觉稿\n    - 浅色\n    - 深色\n  - 评
 
 其他支援 skill 的 App，把 skill 的資料夾複製到該 App 存放 skill 的位置即可。
 
+`handy` skill 要用 MCP 伺服器，所以需要 Lifetime，而 Mac 版的 Lifetime 還沒有開放購買。`board` skill 是免費的，沒有 handy.md 也能用。
+
 ## 現在能用嗎
 
-handy.md 目前是 0.6.0 版，還沒有正式推出。
+能。iPhone、iPad 和 Mac 版都已經推出。
 
 | 平台 | 狀態 |
 |---|---|
-| iPhone、iPad、Mac | 最先上架 App Store，是同一個 App，只需購買一次 |
-| Windows、Android | 正在開發，還沒有推出日期 |
-| 網頁 | [handy.md/new](https://handy.md/new?lang=zh) 可以在瀏覽器裡寫一篇筆記，不需要帳號。能打開你自己筆記庫（在 iCloud 或 WebDAV 伺服器上）的網頁版正在測試。 |
+| iPhone、iPad | 在 [App Store](https://apps.apple.com/app/id6841505039) 下載，中國大陸和歐盟的 App Store 暫時還沒有 |
+| Mac | [在這裡下載](https://download.handy.md/Handy.dmg)，需要 macOS 13 或以上版本，之後會自己更新。目前是免費版，它的 Lifetime 即將開放購買。 |
+| 網頁 | [handy.md/new](https://handy.md/new?lang=zh) 可以在瀏覽器裡寫一篇筆記，不需要帳號。[app.handy.md](https://app.handy.md/) 還在測試，筆記存在瀏覽器裡；用電腦上的 Chrome 或 Edge，還可以打開一個檔案夾裡的 `.md` 檔案。 |
 
-可以一直免費書寫，沒有時間限制。永久版是一次買斷，增加這些功能：透過你自己的 iCloud 或 WebDAV 伺服器同步，自動合併衝突，供 AI App 使用的 MCP 伺服器，輸出 PDF、網頁和 EPUB，範本，另外五套主題，以及 7 天以前的歷史版本。
+暫時沒有 Windows 和 Android 版的計畫。
+
+可以一直免費書寫，沒有時間限制。Lifetime（永久版）是一次買斷，增加這些功能：透過你自己的 iCloud 或 WebDAV 伺服器同步，自動合併衝突，供 AI App 使用的 MCP 伺服器，輸出 PDF，另外五套主題，7 天以前的歷史版本，以及購買後 12 個月內推出的每一項新功能。詳見[價格](https://handy.md/zh/pricing)（網站為簡體中文）。
 
 ## 問題和建議
 

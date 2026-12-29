@@ -10,7 +10,7 @@
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · 한국어
 
-[웹사이트](https://handy.md/ko) · [편집기 써 보기](https://handy.md/new?lang=ko) · [업데이트 내역](https://handy.md/ko/changelog)
+[웹사이트](https://handy.md/ko) · [App Store](https://apps.apple.com/app/id6841505039) · [Mac용 다운로드](https://download.handy.md/Handy.dmg) · [편집기 써 보기](https://handy.md/new?lang=ko) · [업데이트 내역](https://handy.md/ko/changelog)
 
 <br>
 
@@ -31,7 +31,7 @@
 
 ## 그림도 텍스트입니다
 
-보드, 마인드맵, 다이어그램은 모두 노트 안의 코드 블록입니다. 화면에서 보드나 마인드맵을 편집하면 handy.md가 해당 텍스트도 고치므로, 어떤 편집기에서든 파일을 읽을 수 있습니다. 보드의 텍스트 형식은 공개 규격으로 [handymd/board](https://github.com/handymd/board)에 정리하고 있습니다.
+보드, 마인드맵, 다이어그램은 모두 노트 안의 코드 블록입니다. 화면에서 보드나 마인드맵을 편집하면 handy.md가 해당 텍스트도 고치므로, 어떤 편집기에서든 파일을 읽을 수 있습니다. 보드의 텍스트 형식은 공개되어 있으며, 명세는 [handymd/board](https://github.com/handymd/board)에 있습니다.
 
 ### 보드
 
@@ -103,13 +103,13 @@ mindmap m 0,440 "- 다음 단계\n  - 시안\n    - 라이트\n    - 다크\n  -
 | 기능 | 설명 |
 |---|---|
 | **정리** | 여러 단계로 중첩되는 폴더, 하위 태그를 둘 수 있는 `#태그`, `[[위키 링크]]`와 백링크를 씁니다. 백링크에는 아직 링크하지 않은 언급도 나옵니다. 속성은 YAML front matter입니다. |
-| **검색** | 빠른 열기(<kbd>⌘P</kbd>)는 먼저 제목을 유사 검색하고(병음 포함), 이어서 모든 노트의 본문을 찾습니다. 검색하면 쓰인 낱말이 달라도 같은 내용을 다룬 노트까지 찾으며, 여기에 쓰는 모델은 기기에서 실행됩니다. |
+| **검색** | 빠른 열기(<kbd>⇧⌘P</kbd>)는 먼저 제목을 유사 검색하고(병음 포함), 이어서 모든 노트의 본문을 찾습니다. 영어와 중국어 노트는 쓰인 낱말이 달라도 같은 내용을 다룬 것까지 찾으며, 여기에 쓰는 모델은 기기에서 실행됩니다. |
 | **표** | 셀 하나하나가 독립된 편집기여서 서식, 목록, 링크를 넣을 수 있습니다. |
-| **모으기** | 웹, Word, Google Docs에서 서식을 유지한 채 붙여넣습니다. 웹 페이지를 저장하고, 어느 앱에서든 전역 단축키로 빠른 메모를 적고, ‘메모’ 앱이나 Obsidian 보관함을 가져올 수 있습니다. |
-| **암호** | 암호를 세로줄 두 개씩(`\|\|`)으로 감싸면 화면에는 점 여섯 개만 보입니다. 암호화를 켜면 파일에는 암호문이 저장되고, 값을 보려면 Touch ID, Face ID 또는 로그인 암호로 확인해야 합니다. |
+| **수식** | LaTeX으로 씁니다. 줄 안에도, 별도의 줄에도 넣을 수 있고 화학식도 지원합니다. |
+| **모으기** | 웹, Word, Google Docs에서 서식을 유지한 채 붙여넣습니다. Mac에서는 어느 앱에서든 전역 단축키로 빠른 메모를 적고, ‘메모’ 앱이나 Obsidian 보관함을 가져올 수 있습니다. |
 | **버전 기록** | 노트를 이전 버전과 단어 단위로 비교하고 복원할 수 있습니다. 기록은 각 기기에 저장됩니다. |
-| **내보내기** | 노트 하나를 Markdown, 일반 텍스트, PDF, 웹 페이지, EPUB으로 내보냅니다. 폴더, 태그 또는 보관함 전체는 PDF를 뺀 나머지 형식으로 내보낼 수 있습니다. |
-| **AI 앱** | 들어 있는 [MCP](https://modelcontextprotocol.io) 서버로 Claude, Cursor 같은 앱이 노트를 검색하고 읽을 수 있으며, 허용하면 고칠 수도 있습니다. 서버는 사용자의 컴퓨터에서 실행됩니다. |
+| **내보내기** | 노트 하나를 Markdown, 일반 텍스트, PDF, 웹 페이지로 내보냅니다. 폴더, 태그 또는 보관함 전체는 PDF를 뺀 나머지 형식으로 내보낼 수 있습니다. |
+| **AI 앱** | 들어 있는 [MCP](https://modelcontextprotocol.io) 서버로 Claude, Cursor 같은 앱이 노트를 검색하고 읽을 수 있으며, 허용하면 고칠 수도 있습니다. 서버는 사용자의 Mac에서 실행되며, Lifetime이 필요합니다. |
 
 각 기능은 [사용 안내](https://handy.md/ko/guide/getting-started)에서 설명합니다.
 
@@ -124,17 +124,21 @@ AI 앱에서 handy.md를 쓰도록 돕는 스킬이 두 가지 있습니다. [`h
 
 스킬을 지원하는 다른 앱에서는 스킬 폴더를 그 앱이 스킬을 두는 위치에 복사하세요.
 
+`handy` 스킬은 MCP 서버를 쓰므로 Lifetime이 필요합니다. Mac용 Lifetime은 아직 판매하지 않습니다. `board` 스킬은 무료이며 handy.md 없이도 쓸 수 있습니다.
+
 ## 지원 현황
 
-handy.md는 현재 버전 0.6.0이며 아직 출시되지 않았습니다.
+iPhone, iPad, Mac용이 나와 있습니다.
 
 | 플랫폼 | 상태 |
 |---|---|
-| iPhone, iPad, Mac | App Store에 가장 먼저 출시됩니다. 같은 앱 하나이고 한 번만 구입하면 됩니다 |
-| Windows, Android | 개발 중이며 출시일은 정해지지 않았습니다 |
-| 웹 | [handy.md/new](https://handy.md/new?lang=ko)에서 계정 없이 브라우저로 노트 하나를 쓸 수 있습니다. iCloud나 WebDAV 서버에 있는 내 보관함을 여는 웹 버전은 테스트 중입니다. |
+| iPhone, iPad | [App Store](https://apps.apple.com/app/id6841505039)에서 다운로드할 수 있습니다. 중국 본토와 유럽 연합의 App Store에는 아직 없습니다 |
+| Mac | [여기에서 다운로드](https://download.handy.md/Handy.dmg)하세요. macOS 13 이상이 필요하며 업데이트는 앱이 스스로 합니다. 지금은 무료 버전이고, Lifetime은 곧 판매합니다. |
+| 웹 | [handy.md/new](https://handy.md/new?lang=ko)에서 계정 없이 브라우저로 노트 하나를 쓸 수 있습니다. 테스트 중인 [app.handy.md](https://app.handy.md/)에서는 노트가 브라우저에 저장됩니다. 컴퓨터의 Chrome이나 Edge에서는 폴더에 있는 `.md` 파일도 열 수 있습니다. |
 
-기간 제한 없이 무료로 쓸 수 있습니다. 한 번 구입하는 평생 이용권에는 사용자의 iCloud나 WebDAV 서버를 통한 동기화, 충돌 자동 병합, AI 앱을 위한 MCP 서버, PDF·웹 페이지·EPUB으로 내보내기, 템플릿, 추가 테마 다섯 가지, 7일이 지난 버전 기록이 포함됩니다.
+Windows와 Android 버전은 당분간 계획이 없습니다.
+
+기간 제한 없이 무료로 쓸 수 있습니다. Lifetime(평생 이용권)은 한 번만 결제하며, 사용자의 iCloud나 WebDAV 서버를 통한 동기화, 충돌 자동 병합, AI 앱을 위한 MCP 서버, PDF 내보내기, 추가 테마 다섯 가지, 7일이 지난 버전 기록, 그리고 구입 후 12개월 안에 나온 모든 새 기능이 포함됩니다. 자세한 내용은 [가격](https://handy.md/ko/pricing)에 있습니다.
 
 ## 질문과 문제 신고
 
